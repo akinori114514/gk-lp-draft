@@ -4,8 +4,8 @@
 :root{
   --base:#F5F2EB; --white:#FFFFFF; --sumi:#1C1B1A; --sumi-card:#242321; --tone:#EAE4D8;
   --green:#0B5D36;
-  --ink:#111111; --sub:#4A4640; --meta:#6B665E; --line:#D8D2C6;
-  --d-ink:#FFFFFF; --d-sub:#C9C4BA; --d-meta:#9C978E; --d-line:#3A3734;
+  --ink:#111111; --sub:#2E2B27; --meta:#58534B; --line:#D8D2C6;
+  --d-ink:#FFFFFF; --d-sub:#DDD8CF; --d-meta:#AAA59C; --d-line:#3A3734;
   --font:'Outfit','Noto Sans JP',sans-serif;
   --ease-out:cubic-bezier(.22,1,.36,1); --ease-back:cubic-bezier(.34,1.56,.64,1); --ease-inout:cubic-bezier(.7,0,.2,1);
   /* 左右の余白：スマホ24 → PC120（1440基準） */
@@ -15,7 +15,7 @@
   --s4:clamp(24px,3.33vw,48px); --s3:clamp(16px,1.67vw,24px); --s2:clamp(8px,1.11vw,16px); --s1:clamp(4px,.56vw,8px);
   /* 文字8段階（スマホ → PC） */
   --f-display:clamp(48px,8.89vw,128px); --f-h1:clamp(40px,4.44vw,64px); --f-h2:clamp(28px,2.78vw,40px);
-  --f-h3:clamp(20px,1.94vw,28px); --f-h4:20px; --f-body:16px; --f-small:14px; --f-cap:12px;
+  --f-h3:clamp(20px,1.94vw,28px); --f-h4:20px; --f-body:17px; --f-small:15px; --f-cap:13px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -88,9 +88,11 @@ ul,ol{padding:0;list-style:none}
 .head2 > :last-child{flex:0 1 calc(50% - 12px);min-width:0}
 .head2 + *{margin-top:var(--s6)}
 
-/* 写真は白黒（今の写真は移転前のもの。撮り直すまでの扱い） */
+/* 写真（カラー。今の写真は移転前のもの） */
 .ph{overflow:hidden;background:var(--tone)}
-.ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.ph img{width:100%;height:100%;object-fit:cover}
+/* 見出しは | の位置（<wbr>）でだけ改行する */
+.c-h1,.c-h2{word-break:keep-all;overflow-wrap:anywhere}
 
 /* 下書きのときだけ出る表示 */
 .draftbar{background:var(--sumi);color:var(--d-sub);font-size:var(--f-cap);line-height:1.6;letter-spacing:.08em;text-align:center;padding:8px var(--gutter)}
@@ -109,38 +111,54 @@ ul,ol{padding:0;list-style:none}
 .hd__btn{display:none;appearance:none;border:0;background:none;padding:12px 0 12px 12px;font-family:'Outfit',sans-serif;font-size:var(--f-small);font-weight:600;letter-spacing:.18em;color:var(--ink);cursor:pointer}
 
 /* ── ファーストビュー（トップ） ── */
-.fv{padding:var(--s5) 0 var(--s7)}
-.fv__grid{align-items:center;row-gap:var(--s5)}
-.fv__copy{grid-column:1/8}
-.fv__copy .c-h1{margin-top:var(--s3)}
-.fv__copy .c-body{margin-top:var(--s4);max-width:34em}
+.fv{padding:var(--s4) 0 var(--s6)}
+.fv__copy .c-h1{margin-top:var(--s2)}
+.fv__copy .c-body{margin-top:var(--s3);max-width:34em}
 .fv__cta{margin-top:var(--s4);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s4)}
-.fv__ph{grid-column:8/13;margin-right:calc(var(--gutter) * -1);height:min(720px,52vw)}
+.fv__ph{margin-top:var(--s5);height:min(600px,40vw);max-width:1680px;margin-left:auto;margin-right:auto}
+.fv__ph img{object-position:50% 55%}
+/* カルテの数字の帯（飾り） */
+.spec{overflow:hidden;border-bottom:1px solid var(--line);padding:14px 0;font-family:'Outfit',sans-serif;font-size:var(--f-small);font-weight:500;letter-spacing:.06em;color:var(--meta);font-variant-numeric:tabular-nums;white-space:nowrap}
+.spec__in{display:inline-flex;gap:48px;animation:spec 60s linear infinite}
+.spec span{display:inline-flex;gap:10px}
+.spec b{color:var(--green);font-weight:700}
+.spec i{font-style:normal;color:var(--line)}
+@keyframes spec{to{translate:-50% 0}}
+.fv .todo{margin-top:var(--s2)}
 
 /* ── 下層ページの頭 ── */
 .ph-head{padding:var(--s5) 0 var(--s6)}
 .ph-head .c-body{max-width:34em}
 
 /* ── 工房について（3つの約束） ── */
-.promise{grid-column:7/13}
+.promise{grid-column:6/13;align-self:start}
+.about__ph{grid-column:1/5;max-width:330px}
+.about__ph .ph{aspect-ratio:330/250}
 .about__lead{grid-column:1/6}
 .about__lead .c-h2 + .c-body{margin-top:var(--s4)}
 
 /* ── できること（墨・番号カード） ── */
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .c-card{display:flex;flex-direction:column;padding:40px 0 0;border-top:1px solid var(--d-line);color:inherit;text-decoration:none}
-.c-num{font-size:clamp(96px,9.72vw,140px);font-weight:800;line-height:.85;letter-spacing:-.01em;color:transparent;-webkit-text-stroke:2px var(--d-meta);background:linear-gradient(var(--white),var(--white)) 0 100%/100% 0% no-repeat;-webkit-background-clip:text;background-clip:text;transition:background-size .9s var(--ease-out),-webkit-text-stroke-color .5s}
-.c-card.on .c-num{background-size:100% 100%;-webkit-text-stroke-color:var(--white)}
-.c-card .c-label{margin-top:32px}
+.c-num{font-family:'Outfit',sans-serif;font-size:var(--f-h2);font-weight:700;line-height:1;letter-spacing:.02em;color:var(--d-meta);font-variant-numeric:tabular-nums}
+.c-card .c-label{margin-top:var(--s3)}
 .c-card .c-h4{margin-top:8px}
 .c-card .c-small{margin-top:12px}
 .c-card .c-link{margin-top:auto;padding-top:var(--s3)}
 .c-card .c-tag{align-self:flex-start;margin-top:var(--s3)}
 
+/* ── 料金の目安（墨の帯の中） ── */
+.quick{margin-top:var(--s6);padding-top:var(--s4);border-top:1px solid var(--d-line)}
+.quick__list{margin:var(--s3) 0 var(--s4);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.quick__n{font-size:var(--f-small);font-weight:700;color:var(--d-sub)}
+.quick__v{margin-top:4px;font-family:'Outfit','Noto Sans JP',sans-serif;font-size:var(--f-h2);font-weight:700;line-height:1.3;color:var(--white);font-variant-numeric:tabular-nums}
+.quick__v small{display:block;font-size:var(--f-cap);font-weight:500;color:var(--d-meta)}
+
 /* ── クラブカルテ ── */
 .karte__text{grid-column:1/6}
 .karte__text .c-h2 + .c-body{margin-top:var(--s4)}
-.karte__items{margin-top:var(--s4);display:flex;flex-wrap:wrap;gap:8px}
+.karte__items{margin-top:var(--s4);display:flex;flex-wrap:wrap;gap:4px 20px;font-size:var(--f-small);font-weight:700}
+.karte__items li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:8px;vertical-align:2px}
 .karte__sheet{grid-column:7/13;background:var(--white);padding:var(--s4)}
 .sheet__head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:var(--s2);border-bottom:2px solid var(--ink)}
 .sheet{width:100%;border-collapse:collapse;font-size:var(--f-small);line-height:1.8}
@@ -160,6 +178,7 @@ ul,ol{padding:0;list-style:none}
 .plan__price{margin-top:var(--s3);display:flex;align-items:baseline;flex-wrap:wrap;gap:0 12px;font-size:var(--f-h1);font-weight:800;line-height:1.2;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .plan__price small{font-size:var(--f-small);font-weight:700;letter-spacing:.04em}
 .plan__for{margin-top:var(--s2)}
+.plan__sum{margin-top:var(--s3);padding-top:var(--s2);border-top:1px solid var(--line);font-size:var(--f-body);font-weight:700;line-height:1.8}
 .plan__list{margin-top:var(--s4);border-bottom:1px solid var(--line)}
 .plan__list li{display:grid;grid-template-columns:1fr;padding:var(--s2) 0;border-top:1px solid var(--line);font-size:var(--f-body);line-height:1.8;font-weight:700;font-feature-settings:"palt"}
 .plan__list li small{display:block;font-size:var(--f-small);font-weight:400;color:var(--sub)}
@@ -180,9 +199,8 @@ ul,ol{padding:0;list-style:none}
 /* ── 流れ（番号は輪郭 → 緑で塗る） ── */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .step{border-top:1px solid var(--line);padding-top:var(--s4)}
-.step .c-num{-webkit-text-stroke-color:var(--line);background-image:linear-gradient(var(--green),var(--green))}
-.step.on .c-num{background-size:100% 100%;-webkit-text-stroke-color:var(--green)}
-.step .c-h4{margin-top:var(--s4)}
+.step .c-num{color:var(--green)}
+.step .c-h4{margin-top:var(--s3)}
 .step .c-small{margin-top:var(--s2)}
 
 /* ── お客様の声 ── */
@@ -250,8 +268,9 @@ a.news__row:hover .news__more{translate:8px 0}
 /* ── 写真の並び・地図 ── */
 .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .strip .ph{aspect-ratio:1}
+.strip figcaption{margin-top:8px}
 .map{height:100%;min-height:360px;background:var(--tone)}
-.map iframe{display:block;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05)}
+.map iframe{display:block;width:100%;height:100%;border:0}
 .shop__info{grid-column:1/7}
 .shop__map{grid-column:7/13}
 .msg__ph{grid-column:1/6;aspect-ratio:4/3}
@@ -262,6 +281,7 @@ a.news__row:hover .news__more{translate:8px 0}
 .contact__in{display:flex;align-items:center;justify-content:space-between;gap:var(--s5)}
 .contact__in .c-body{margin-top:var(--s4)}
 .contact__links{margin-top:var(--s4);display:flex;flex-direction:column;align-items:flex-start;gap:var(--s2)}
+.contact__links .c-link{min-height:44px;font-size:var(--f-body)}
 
 /* ── フッター ── */
 .ft{background:var(--sumi);color:var(--d-sub);padding:var(--s6) 0 40px;font-size:var(--f-small);line-height:1.9}
@@ -287,8 +307,8 @@ a.news__row:hover .news__more{translate:8px 0}
   html{scroll-behavior:auto}
   .js .m-up,.js .m-pop{opacity:1 !important;animation:none !important;translate:0 0 !important;scale:1 !important}
   .js .m-wipe{clip-path:none !important;animation:none !important}
-  .c-num{transition:none}
   *{transition-duration:.01ms !important}
+  .spec__in{animation:none}
 }
 
 /* ── タブレット以下 ── */
@@ -297,10 +317,10 @@ a.news__row:hover .news__more{translate:8px 0}
   .cards{grid-template-columns:repeat(2,1fr);row-gap:var(--s5)}
   .head2{flex-direction:column;align-items:flex-start}
   .head2 > :last-child{flex:none;width:100%}
-  .about__lead,.promise,.karte__text,.karte__sheet,.shop__info,.shop__map,.msg__ph,.msg__text,.pg__head,.pg__body{grid-column:1/-1}
-  .about__lead + .promise,.karte__text + .karte__sheet,.shop__info + .shop__map,.msg__ph + .msg__text{margin-top:var(--s5)}
-  .fv__copy{grid-column:1/-1}
-  .fv__ph{grid-column:1/-1;margin-left:calc(var(--gutter) * -1);height:auto;aspect-ratio:16/10}
+  .about__lead,.about__ph,.promise,.karte__text,.karte__sheet,.shop__info,.shop__map,.msg__ph,.msg__text,.pg__head,.pg__body{grid-column:1/-1}
+  .about__lead + .promise,.about__ph + .promise,.karte__text + .karte__sheet,.shop__info + .shop__map,.msg__ph + .msg__text{margin-top:var(--s5)}
+  .fv__ph{height:auto;aspect-ratio:16/10}
+  .quick__list{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s4)}
 }
 /* ── スマホ ── */
 @media (max-width:760px){
@@ -339,4 +359,7 @@ a.news__row:hover .news__more{translate:8px 0}
   /* 本文は幅が狭いと文節改行で行末がそろわないので、通常の改行にする（見出しは文節のまま） */
   .c-body,.c-small,.c-cap,.c-row dd,.post__body p,.price__name small,.plan__list li small{word-break:normal}
   .ft__nav{grid-template-columns:1fr}
+  .ft__nav a{display:block;padding:6px 0}
+  .fv__ph{aspect-ratio:4/3}
+  .fv__ph img{object-position:52% 50%}
 }
