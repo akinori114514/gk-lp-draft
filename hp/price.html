@@ -15,77 +15,101 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<p class="draftbar">検討用の下書きです。料金・プラン・文章は確認中で、緑の枠は確認が必要な点です。</p>
-<header class="hd">
+<p class="draftbar">検討用の下書きです。料金・プラン・文章は確認中で、点線の枠は確認が必要な点です。</p>
+<header class="hd" id="top">
   <div class="wrap hd__in">
-    <a class="hd__logo" href="index.html"><img src="assets/img/logo.png" width="339" height="120" alt="Golfer's工房（ゴルファーズ工房）"></a>
-    <nav class="c-nav" id="menu" aria-label="メインメニュー"><a href="price.html" aria-current="page">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a class="c-pill" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談</a></nav>
-    <button class="hd__btn" type="button" aria-expanded="false" aria-controls="menu">MENU</button>
+    <a class="hd__logo" href="index.html" aria-label="ゴルファーズ工房 トップへ"><img src="assets/img/logo.png" width="339" height="120" alt="Golfer's工房（ゴルファーズ工房）"></a>
+    <nav class="hd__nav" aria-label="メインメニュー"><a href="index.html#about">工房の人</a><a href="price.html" aria-current="page">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a class="hd__cta" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談</a></nav>
+    <div class="hd__sp-actions">
+      <a class="hd__cta" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINE相談</a>
+      <button class="hd__menu-btn" type="button" aria-expanded="false" aria-controls="sp-menu">メニュー</button>
+    </div>
   </div>
+  <nav class="sp-nav" id="sp-menu" aria-label="モバイルメニュー">
+    <div class="sp-nav__links"><a href="index.html#about">工房の人</a><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a href="news.html">お知らせ</a><a href="index.html#contact">ご相談</a></div>
+    <div class="sp-nav__cta">
+      <a class="btn" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談</a>
+      <a class="btn btn--outline" href="tel:03-6873-7424">電話する</a>
+    </div>
+  </nav>
 </header>
 
 <main>
-<section class="ph-head">
+<section class="phd">
   <div class="wrap">
-    <div class="head2">
-      <p class="c-eyebrow"><span>PRICE</span></p><h1 class="c-sec">料金表</h1>
-      <div class="m-up js-in" style="animation-delay:100ms"><p class="c-body">修理と調整の料金です。会員でなくても、どなたでもご利用いただけます。</p><p class="c-body">料金は工賃です。グリップやシャフトなどの部材代は、別途かかります。</p><span class="todo">金額が税込か税別かを確認する（330円・550円は税込らしい数字、2,800円・1,400円などはどちらか分からない）</span></div>
+    <p class="phd__crumb"><a href="index.html">トップ</a>　›　料金表</p>
+    <p class="eyebrow">工賃の一覧</p>
+    <h1 class="phd__title">料金表</h1>
+    <div class="phd__lead"><p>修理と調整の料金です。会員でなくても、どなたでもご利用いただけます。</p><p>料金は工賃です。グリップやシャフトなどの部材代は、別途かかります。</p><span class="todo">金額が税込か税別かを確認する（330円・550円は税込らしい数字、2,800円・1,400円などはどちらか分からない）</span></div>
+  </div>
+</section>
+
+  <section class="sec sec--paper">
+    <div class="wrap">
+      <section class="pg" id="grip">
+        <div><p class="eyebrow">GRIP</p><h2 class="pg__title">グリップ交換</h2></div>
+        <div class="pg__body"><div class="price"><p class="price__name">当店でお買い上げのグリップ</p><p class="price__val">330<small>円／本</small></p></div><div class="price"><p class="price__name">お持ち込みのグリップ</p><p class="price__val">550<small>円／本</small></p></div><div class="price"><p class="price__name">グリップの再利用</p><p class="price__val">660<small>円／本</small></p><p class="price__note">状態によってはグリップが破損する場合があります。その場合の保証はいたしかねます。</p></div><div class="price"><p class="price__name">下巻きテープ3重巻き以上</p><p class="price__val">+110<small>円／本</small></p></div></div>
+      </section><section class="pg" id="shaft">
+        <div><p class="eyebrow">SHAFT</p><h2 class="pg__title">シャフト交換</h2></div>
+        <div class="pg__body"><div class="price"><p class="price__name">シャフト交換</p><p class="price__val">3,300<small>円／本</small></p><p class="price__note">シャフト抜き1本を含みます。</p></div><div class="price"><p class="price__name">アイアンセット（5本以上）<small>当店でお買い上げの新品シャフト・新品グリップの場合</small></p><p class="price__val">2,800<small>円／本</small></p></div><div class="price"><p class="price__name">アイアンセット（5本以上）<small>上記以外の場合</small></p><p class="price__val">3,300<small>円／本</small></p><p class="price__note"><span class="todo">元の料金表に条件の記載がない行。「上記以外」でよいか確認</span></p></div><div class="price"><p class="price__name">追加のシャフト抜き</p><p class="price__val">550<small>円／本</small></p><p class="price__note">1つのヘッドに対してシャフトを2本抜く場合などに追加となります。</p><p class="price__note"><span class="todo">元の注記（中古シャフトの清掃作業500円など）の意味を確認して書き直す</span></p></div><div class="price"><p class="price__name">スルーボア</p><p class="price__val">1,100<small>円</small></p></div><div class="price"><p class="price__name">ヘッド抜き</p><p class="price__val">550<small>円／本</small></p></div></div>
+      </section><section class="pg" id="adjust">
+        <div><p class="eyebrow">ADJUSTMENT</p><h2 class="pg__title">クラブ調整</h2></div>
+        <div class="pg__body"><div class="price"><p class="price__name">ロフト角・ライ角の調整</p><p class="price__val">550<small>円／本</small></p><p class="price__note">軟鉄のヘッドのみ承ります。</p></div><div class="price"><p class="price__name">バランス調整（鉛テープ貼り）</p><p class="price__val">550<small>円／本</small></p></div><div class="price"><p class="price__name">バランス調整（シャフト内調整）</p><p class="price__val">1,100<small>円〜／本</small></p><p class="price__note"><span class="todo">元の料金表に同じ名前で1,100円と1,400円の2行がある。違いを確認</span></p></div><div class="price"><p class="price__name">バランス調整（ヘッドに穴あけ）</p><p class="price__val">1,100<small>円／1穴</small></p></div></div>
+      </section><section class="pg" id="length">
+        <div><p class="eyebrow">LENGTH</p><h2 class="pg__title">シャフトカット・伸ばし</h2><p class="pg__lead">グリップをどうするかで料金が変わります。</p></div>
+        <div class="pg__body"><table class="matrix"><thead><tr><td></td><th scope="col">グリップを交換</th><th scope="col">グリップを再利用</th><th scope="col">グリップをお持ち込み</th></tr></thead><tbody><tr><th scope="row">シャフトカット</th><td data-col="グリップを交換"><span>550<small>円</small></span></td><td data-col="グリップを再利用"><span>880<small>円</small></span></td><td data-col="グリップをお持ち込み"><span>770<small>円</small></span></td></tr><tr><th scope="row">シャフト伸ばし（カーボン）</th><td data-col="グリップを交換"><span>1,600<small>円</small></span></td><td data-col="グリップを再利用"><span>1,900<small>円</small></span></td><td data-col="グリップをお持ち込み"><span>1,800<small>円</small></span></td></tr><tr><th scope="row">シャフト伸ばし（スチール）</th><td data-col="グリップを交換"><span>1,100<small>円</small></span></td><td data-col="グリップを再利用"><span>1,400<small>円</small></span></td><td data-col="グリップをお持ち込み"><span>1,300<small>円</small></span></td></tr></tbody></table><p class="matrix__note">1本あたりの料金です。</p></div>
+      </section><section class="pg" id="service">
+        <div><p class="eyebrow">SERVICE</p><h2 class="pg__title">そのほかのサービス</h2></div>
+        <div class="pg__body"><div class="price price--srv"><p class="price__name">引き取り・お届け<small>工房から15km圏内、3,000円以上の修理でうかがいます。内容によっては当日にお渡しできます。</small></p><p class="price__val price__val--text">無料</p><p class="price__note"><span class="todo">現在も同じ条件で行っているか確認</span></p></div><div class="price price--srv"><p class="price__name">練習場での診断<small>ふだんお使いの練習場へうかがい、診断機を使ってクラブ選びをお手伝いします。</small></p><p class="price__val price__val--text">1,000円／1時間</p><p class="price__note"><span class="todo">現在も同じ料金で行っているか確認</span></p></div><div class="price price--srv"><p class="price__name">営業時間外の対応<small>19時を過ぎる場合は、事前にご連絡ください。できる限り対応します。</small></p><p class="price__val price__val--text">要連絡</p></div></div>
+      </section>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec--tight" style="padding-top:0">
-  <div class="wrap">
-    <section class="grid pg" id="grip">
-      <div class="pg__head"><p class="c-label">GRIP</p><h2 class="c-h3">グリップ交換</h2></div>
-      <div class="pg__body m-up js-in"><div class="prices"><div class="price"><p class="price__name">当店でお買い上げのグリップ</p><p class="price__val">330<small>円／本</small></p></div><div class="price"><p class="price__name">お持ち込みのグリップ</p><p class="price__val">550<small>円／本</small></p></div><div class="price"><p class="price__name">グリップの再利用</p><p class="price__val">660<small>円／本</small></p><p class="c-cap price__note">状態によってはグリップが破損する場合があります。その場合の保証はいたしかねます。</p></div><div class="price"><p class="price__name">下巻きテープ3重巻き以上</p><p class="price__val">+110<small>円／本</small></p></div></div></div>
-    </section><section class="grid pg" id="shaft">
-      <div class="pg__head"><p class="c-label">SHAFT</p><h2 class="c-h3">シャフト交換</h2></div>
-      <div class="pg__body m-up js-in"><div class="prices"><div class="price"><p class="price__name">シャフト交換</p><p class="price__val">3,300<small>円／本</small></p><p class="c-cap price__note">シャフト抜き1本を含みます。</p></div><div class="price"><p class="price__name">アイアンセット（5本以上）<small>当店でお買い上げの新品シャフト・新品グリップの場合</small></p><p class="price__val">2,800<small>円／本</small></p></div><div class="price"><p class="price__name">アイアンセット（5本以上）<small>上記以外の場合</small></p><p class="price__val">3,300<small>円／本</small></p><p class="price__note"><span class="todo">元の料金表に条件の記載がない行。「上記以外」でよいか確認</span></p></div><div class="price"><p class="price__name">追加のシャフト抜き</p><p class="price__val">550<small>円／本</small></p><p class="c-cap price__note">1つのヘッドに対してシャフトを2本抜く場合などに追加となります。</p><p class="price__note"><span class="todo">元の注記（中古シャフトの清掃作業500円など）の意味を確認して書き直す</span></p></div><div class="price"><p class="price__name">スルーボア</p><p class="price__val">1,100<small>円</small></p></div><div class="price"><p class="price__name">ヘッド抜き</p><p class="price__val">550<small>円／本</small></p></div></div></div>
-    </section><section class="grid pg" id="adjust">
-      <div class="pg__head"><p class="c-label">ADJUSTMENT</p><h2 class="c-h3">クラブ調整</h2></div>
-      <div class="pg__body m-up js-in"><div class="prices"><div class="price"><p class="price__name">ロフト角・ライ角の調整</p><p class="price__val">550<small>円／本</small></p><p class="c-cap price__note">軟鉄のヘッドのみ承ります。</p></div><div class="price"><p class="price__name">バランス調整（鉛テープ貼り）</p><p class="price__val">550<small>円／本</small></p></div><div class="price"><p class="price__name">バランス調整（シャフト内調整）</p><p class="price__val">1,100<small>円〜／本</small></p><p class="price__note"><span class="todo">元の料金表に同じ名前で1,100円と1,400円の2行がある。違いを確認</span></p></div><div class="price"><p class="price__name">バランス調整（ヘッドに穴あけ）</p><p class="price__val">1,100<small>円／1穴</small></p></div></div></div>
-    </section><section class="grid pg" id="length">
-      <div class="pg__head"><p class="c-label">LENGTH</p><h2 class="c-h3">シャフトカット・伸ばし</h2><p class="c-small">グリップをどうするかで料金が変わります。</p></div>
-      <div class="pg__body m-up js-in"><table class="matrix"><thead><tr><td></td><th scope="col">グリップを交換</th><th scope="col">グリップを再利用</th><th scope="col">グリップをお持ち込み</th></tr></thead><tbody><tr><th scope="row">シャフトカット</th><td data-col="グリップを交換"><span>550<small>円</small></span></td><td data-col="グリップを再利用"><span>880<small>円</small></span></td><td data-col="グリップをお持ち込み"><span>770<small>円</small></span></td></tr><tr><th scope="row">シャフト伸ばし（カーボン）</th><td data-col="グリップを交換"><span>1,600<small>円</small></span></td><td data-col="グリップを再利用"><span>1,900<small>円</small></span></td><td data-col="グリップをお持ち込み"><span>1,800<small>円</small></span></td></tr><tr><th scope="row">シャフト伸ばし（スチール）</th><td data-col="グリップを交換"><span>1,100<small>円</small></span></td><td data-col="グリップを再利用"><span>1,400<small>円</small></span></td><td data-col="グリップをお持ち込み"><span>1,300<small>円</small></span></td></tr></tbody></table><p class="c-cap" style="margin-top:var(--s2)">1本あたりの料金です。</p></div>
-    </section><section class="grid pg" id="service">
-      <div class="pg__head"><p class="c-label">SERVICE</p><h2 class="c-h3">そのほかのサービス</h2></div>
-      <div class="pg__body m-up js-in"><div class="prices"><div class="price price--srv"><p class="price__name">引き取り・お届け<small>工房から15km圏内、3,000円以上の修理でうかがいます。内容によっては当日にお渡しできます。</small></p><p class="price__val" style="font-size:var(--f-h4)">無料</p><p class="price__note"><span class="todo">現在も同じ条件で行っているか確認</span></p></div><div class="price price--srv"><p class="price__name">練習場での診断<small>ふだんお使いの練習場へうかがい、診断機を使ってクラブ選びをお手伝いします。</small></p><p class="price__val" style="font-size:var(--f-h4)">1,000円／1時間</p><p class="price__note"><span class="todo">現在も同じ料金で行っているか確認</span></p></div><div class="price price--srv"><p class="price__name">営業時間外の対応<small>19時を過ぎる場合は、事前にご連絡ください。できる限り対応します。</small></p><p class="price__val" style="font-size:var(--f-h4)">要連絡</p></div></div></div>
-    </section>
-  </div>
-</section>
-
-<section class="sec white" id="contact">
-  <div class="wrap contact__in">
-    <div>
-      <p class="c-eyebrow"><span>CONTACT</span></p><h2 class="c-sec">ご相談</h2>
-      <p class="c-body">相談だけでもかまいません。<br>「グリップを3本替えたい」のひとことから、どうぞ。</p>
-      <div class="contact__links">
-        <a class="c-link" href="tel:03-6873-7424">電話　03-6873-7424</a>
-        <a class="c-link" href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">Instagram のDM</a>
+  <section class="sec sec--paper" id="contact">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">ご相談</p><h2 class="sec-title">相談だけでも、<wbr>お気軽にどうぞ。</h2><p class="sec-lead">「グリップを3本替えたい」のひとことから。ご都合のいい方法でご連絡ください。</p></div>
+      <div class="contact-grid">
+        <article class="contact-card contact-card--line" id="line">
+          <p class="contact-card__label"><svg width="18" height="18" viewBox="0 0 24 24" stroke-width="2.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>いちばん手軽</p>
+          <h3 class="contact-card__title">LINEで相談</h3>
+          <p class="contact-card__text">クラブの悩みや、営業時間外のご来店のご相談も、トークからどうぞ。</p>
+          <div class="contact-card__foot">
+            <a class="btn btn--white" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談する →</a>
+            <span class="todo">LINE公式アカウントのURLが未設定（ボタンは仮のリンク）</span>
+          </div>
+        </article>
+        <article class="contact-card">
+          <p class="contact-card__label"><svg width="17" height="17" viewBox="0 0 24 24" stroke-width="2.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>お急ぎのときに</p>
+          <h3 class="contact-card__title">電話で相談</h3>
+          <a class="contact-card__tel" href="tel:03-6873-7424">03-6873-7424</a>
+          <p class="contact-card__sub">11:00〜19:00（火曜定休）<br>作業中は電話に出られないことがあります。折り返しますので、お名前を残してください。</p>
+        </article>
+        <article class="contact-card">
+          <p class="contact-card__label"><svg width="18" height="18" viewBox="0 0 24 24" stroke-width="2.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>日々の様子を見る</p>
+          <h3 class="contact-card__title">Instagram</h3>
+          <p class="contact-card__text">日々の作業や入荷を載せています。DMからのご相談もどうぞ。</p>
+          <div class="contact-card__foot">
+            <a class="btn btn--outline" href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">@golferskoubou ↗</a>
+          </div>
+        </article>
       </div>
-      <p class="c-cap" style="margin-top:var(--s3)">作業中は電話に出られないことがあります。折り返しますので、お名前を残してください。</p>
-      <span class="todo">LINE公式アカウントのURLが未設定（ボタンは仮のリンク）</span>
     </div>
-    <a class="c-circle m-pop js-in" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener"><span>LINEで相談</span><span class="arr" aria-hidden="true">→</span></a>
-  </div>
-</section>
+  </section>
 </main>
 
 <footer class="ft">
   <div class="wrap">
     <div class="ft__in">
-      <div>
-        <p class="ft__name">ゴルファーズ工房</p>
-        <p>〒174-0046　東京都板橋区蓮根2丁目19-27<br>都営三田線 蓮根駅<br>営業 11:00〜19:00　定休 火曜日<br><a href="tel:03-6873-7424">03-6873-7424</a></p>
+      <div class="ft__brand">
+        <a class="ft__logo-plate" href="index.html" aria-label="ゴルファーズ工房 トップへ"><img src="assets/img/logo.png" width="339" height="120" alt="Golfer's工房（ゴルファーズ工房）"></a>
+        <p class="ft__addr">〒174-0046 東京都板橋区蓮根2丁目19-27<br>都営三田線 蓮根駅<br>営業 11:00〜19:00　定休 火曜日<br>TEL <a class="num" href="tel:03-6873-7424">03-6873-7424</a></p>
       </div>
       <nav class="ft__nav" aria-label="フッターメニュー">
-        <a href="index.html">トップ</a><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a href="news.html">お知らせ</a><a href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">Instagram</a>
+        <a href="index.html">トップ</a><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a href="news.html">お知らせ</a><a href="index.html#contact">ご相談</a><a href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">Instagram</a>
       </nav>
     </div>
     <p class="ft__cp">© ゴルファーズ工房</p>

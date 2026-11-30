@@ -15,108 +15,129 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "ゴルファーズ工房", "alternateName": "Golfer's工房", "url": "https://golferskoubou.com/", "telephone": "+81-3-6873-7424", "address": {"@type": "PostalAddress", "postalCode": "174-0046", "addressRegion": "東京都", "addressLocality": "板橋区", "streetAddress": "蓮根2丁目19-27", "addressCountry": "JP"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "19:00"}], "sameAs": ["https://www.instagram.com/golferskoubou/"]}</script>
 </head>
 <body>
-<p class="draftbar">検討用の下書きです。料金・プラン・文章は確認中で、緑の枠は確認が必要な点です。</p>
-<header class="hd">
+<p class="draftbar">検討用の下書きです。料金・プラン・文章は確認中で、点線の枠は確認が必要な点です。</p>
+<header class="hd" id="top">
   <div class="wrap hd__in">
-    <a class="hd__logo" href="index.html"><img src="assets/img/logo.png" width="339" height="120" alt="Golfer's工房（ゴルファーズ工房）"></a>
-    <nav class="c-nav" id="menu" aria-label="メインメニュー"><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html" aria-current="page">店舗案内</a><a class="c-pill" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談</a></nav>
-    <button class="hd__btn" type="button" aria-expanded="false" aria-controls="menu">MENU</button>
+    <a class="hd__logo" href="index.html" aria-label="ゴルファーズ工房 トップへ"><img src="assets/img/logo.png" width="339" height="120" alt="Golfer's工房（ゴルファーズ工房）"></a>
+    <nav class="hd__nav" aria-label="メインメニュー"><a href="index.html#about">工房の人</a><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html" aria-current="page">店舗案内</a><a class="hd__cta" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談</a></nav>
+    <div class="hd__sp-actions">
+      <a class="hd__cta" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINE相談</a>
+      <button class="hd__menu-btn" type="button" aria-expanded="false" aria-controls="sp-menu">メニュー</button>
+    </div>
   </div>
+  <nav class="sp-nav" id="sp-menu" aria-label="モバイルメニュー">
+    <div class="sp-nav__links"><a href="index.html#about">工房の人</a><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a href="news.html">お知らせ</a><a href="index.html#contact">ご相談</a></div>
+    <div class="sp-nav__cta">
+      <a class="btn" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談</a>
+      <a class="btn btn--outline" href="tel:03-6873-7424">電話する</a>
+    </div>
+  </nav>
 </header>
 
 <main>
-<section class="ph-head">
+<section class="phd">
   <div class="wrap">
-    <div class="head2">
-      <p class="c-eyebrow"><span>ACCESS</span></p><h1 class="c-sec">店舗案内</h1>
-      <div class="m-up js-in" style="animation-delay:100ms"><p class="c-body">都営三田線 蓮根駅の近くです。予約なしで、お立ち寄りください。</p></div>
-    </div>
+    <p class="phd__crumb"><a href="index.html">トップ</a>　›　店舗案内</p>
+    <p class="eyebrow">アクセス</p>
+    <h1 class="phd__title">店舗案内</h1>
+    <div class="phd__lead"><p>都営三田線 蓮根駅の近くです。予約なしで、お立ち寄りください。</p></div>
   </div>
 </section>
 
-<section class="sec--tight" style="padding-top:0">
-  <div class="wrap">
-    
-    <div class="grid">
-      <dl class="c-table shop__info">
-        <div class="c-row"><dt>住所</dt><dd>〒174-0046　東京都板橋区蓮根2丁目19-27<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B4%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%82%BA%E5%B7%A5%E6%88%BF%20%E6%9D%BF%E6%A9%8B%E5%8C%BA%E8%93%AE%E6%A0%B92-19-27" target="_blank" rel="noopener">Googleマップで開く</a></dd></div>
-        <div class="c-row"><dt>最寄り駅</dt><dd>都営三田線 蓮根駅<br><span class="todo">駅からの徒歩分数。今のLPに「徒歩5分」と「徒歩1分」の両方が書かれている。駐車場の有無も</span></dd></div>
-        <div class="c-row"><dt>営業時間</dt><dd>11:00〜19:00<br>時間外も、ご連絡いただければ対応します。</dd></div>
-        <div class="c-row"><dt>定休日</dt><dd>火曜日</dd></div>
-        <div class="c-row"><dt>電話</dt><dd><a href="tel:03-6873-7424">03-6873-7424</a></dd></div>
-        <div class="c-row"><dt>Instagram</dt><dd><a href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">@golferskoubou</a><br>日々の作業や入荷は、こちらで。</dd></div>
-      </dl>
-      <div class="shop__map"><div class="map"><iframe src="https://www.google.com/maps?q=%E3%82%B4%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%82%BA%E5%B7%A5%E6%88%BF%20%E6%9D%BF%E6%A9%8B%E5%8C%BA%E8%93%AE%E6%A0%B92-19-27&amp;output=embed&amp;hl=ja" title="ゴルファーズ工房の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec white">
-  <div class="wrap grid">
-    <figure class="msg__ph ph m-wipe js-in"><img src="assets/img/sp1.jpg" width="330" height="250" alt="ドライバーのヘッドとシャフトを持つ職人の手元" loading="lazy"></figure>
-    <div class="msg__text">
-      <p class="c-eyebrow"><span>MESSAGE</span>工房より</p>
-      <h2 class="c-h2" style="margin-top:var(--s3)">入口の扉は、<wbr>いつも開けています</h2>
-      <p class="c-body">どなたでも気軽に入ってきてほしいからです。グリップ一本のご相談でも、お立ち寄りください。</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
-    <div class="head2">
-      <p class="c-eyebrow"><span>PARTNER</span></p><h2 class="c-sec">取り扱い・活動</h2>
-      <div class="head2__lead" class="m-up js-in" style="animation-delay:100ms"><p class="c-body">工房として続けている活動です。</p><span class="todo">どちらも2019年の旧HPのお知らせから。今も続いているか確認</span></div>
-    </div>
-    <div class="cols3 cols2">
-      <div class="m-up js-in"><h3 class="c-h4">東日本学生ゴルフ同好会連盟（HGA）オフィシャルアドバイザー</h3><p class="c-small">連盟の会員の方は、クラブや用品の購入、グリップ・シャフト交換を学生割引でご利用いただけます。サークルへの出張指導もご相談ください。</p></div>
-      <div class="m-up js-in" style="animation-delay:100ms"><h3 class="c-h4">レーザーアキュラシー PINPOINT 正規販売店</h3><p class="c-small">レーザー距離計の実機を置いています。使い方もご説明します。</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
-    <div class="head2">
-      <p class="c-eyebrow"><span>WORKSHOP</span></p><h2 class="c-sec">工房の日々</h2>
-      <div class="head2__lead" class="m-up js-in" style="animation-delay:100ms"><p class="c-body">日々の作業の様子です。</p><span class="todo">写真はすべて移転前の店舗のもの。新しい店舗で撮り直す</span></div>
-    </div>
-    <div class="strip"><figure class="m-up js-in"><div class="ph"><img src="assets/img/ga2.jpg" width="340" height="340" alt="ライ角を調整する手元" loading="lazy"></div><figcaption class="c-cap">ライ角を調整する手元</figcaption></figure><figure class="m-up js-in" style="animation-delay:100ms"><div class="ph"><img src="assets/img/ga4.jpg" width="340" height="340" alt="シャフトを計測する様子" loading="lazy"></div><figcaption class="c-cap">シャフトを計測する様子</figcaption></figure><figure class="m-up js-in" style="animation-delay:200ms"><div class="ph"><img src="assets/img/ga3.jpg" width="340" height="340" alt="ウェッジ" loading="lazy"></div><figcaption class="c-cap">ウェッジ</figcaption></figure><figure class="m-up js-in" style="animation-delay:300ms"><div class="ph"><img src="assets/img/ga1.jpg" width="340" height="340" alt="グリップが並ぶ売り場" loading="lazy"></div><figcaption class="c-cap">グリップが並ぶ売り場</figcaption></figure></div>
-  </div>
-</section>
-
-<section class="sec white" id="contact">
-  <div class="wrap contact__in">
-    <div>
-      <p class="c-eyebrow"><span>CONTACT</span></p><h2 class="c-sec">ご相談</h2>
-      <p class="c-body">相談だけでもかまいません。<br>「グリップを3本替えたい」のひとことから、どうぞ。</p>
-      <div class="contact__links">
-        <a class="c-link" href="tel:03-6873-7424">電話　03-6873-7424</a>
-        <a class="c-link" href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">Instagram のDM</a>
+  <section class="sec">
+    <div class="wrap">
+      
+      <div class="access__grid">
+        <dl class="info-list">
+          <div class="info-row"><dt>店名</dt><dd>ゴルファーズ工房</dd></div>
+          <div class="info-row"><dt>住所</dt><dd>〒174-0046 東京都板橋区蓮根2丁目19-27<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B4%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%82%BA%E5%B7%A5%E6%88%BF%20%E6%9D%BF%E6%A9%8B%E5%8C%BA%E8%93%AE%E6%A0%B92-19-27" target="_blank" rel="noopener">Googleマップで開く ↗</a></dd></div>
+          <div class="info-row"><dt>最寄り駅</dt><dd>都営三田線 蓮根駅<span class="todo">駅からの徒歩分数。今のLPに「徒歩5分」と「徒歩1分」の両方が書かれている。駐車場の有無も</span></dd></div>
+          <div class="info-row"><dt>営業時間</dt><dd>11:00〜19:00<small>時間外も、ご連絡いただければ対応します。</small></dd></div>
+          <div class="info-row"><dt>定休日</dt><dd>火曜日</dd></div>
+          <div class="info-row"><dt>電話</dt><dd><a class="num" href="tel:03-6873-7424">03-6873-7424</a></dd></div>
+          <div class="info-row"><dt>Instagram</dt><dd><a href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">@golferskoubou</a><small>日々の作業や入荷は、こちらで。</small></dd></div>
+        </dl>
+        <div class="map-frame"><iframe src="https://www.google.com/maps?q=%E3%82%B4%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%82%BA%E5%B7%A5%E6%88%BF%20%E6%9D%BF%E6%A9%8B%E5%8C%BA%E8%93%AE%E6%A0%B92-19-27&amp;output=embed&amp;hl=ja" title="ゴルファーズ工房の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       </div>
-      <p class="c-cap" style="margin-top:var(--s3)">作業中は電話に出られないことがあります。折り返しますので、お名前を残してください。</p>
-      <span class="todo">LINE公式アカウントのURLが未設定（ボタンは仮のリンク）</span>
     </div>
-    <a class="c-circle m-pop js-in" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener"><span>LINEで相談</span><span class="arr" aria-hidden="true">→</span></a>
-  </div>
-</section>
+  </section>
+
+  <section class="sec sec--paper">
+    <div class="wrap msg__grid">
+      <figure class="ph"><img src="assets/img/sp1.jpg" width="330" height="250" alt="ドライバーのヘッドとシャフトを持つ職人の手元" loading="lazy"></figure>
+      <div>
+        <p class="eyebrow">工房より</p>
+        <h2 class="sec-title">入口の扉は、<wbr>いつも開けています。</h2>
+        <p class="sec-lead">どなたでも気軽に入ってきてほしいからです。グリップ一本のご相談でも、お立ち寄りください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">取り扱い・活動</p><h2 class="sec-title">工房として、<wbr>続けていること。</h2></div>
+      <div class="card-grid card-grid--2">
+        <div class="info-card"><h3 class="info-card__title">東日本学生ゴルフ同好会連盟（HGA）オフィシャルアドバイザー</h3><p class="info-card__text">連盟の会員の方は、クラブや用品の購入、グリップ・シャフト交換を学生割引でご利用いただけます。サークルへの出張指導もご相談ください。</p></div>
+        <div class="info-card"><h3 class="info-card__title">レーザーアキュラシー PINPOINT 正規販売店</h3><p class="info-card__text">レーザー距離計の実機を置いています。使い方もご説明します。</p></div>
+      </div>
+      <span class="todo">どちらも2019年の旧HPのお知らせから。今も続いているか確認</span>
+    </div>
+  </section>
+
+  <section class="sec sec--paper">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">工房の日々</p><h2 class="sec-title">日々の作業の様子です。</h2></div>
+      <div class="strip"><figure><div class="ph"><img src="assets/img/ga2.jpg" width="340" height="340" alt="ライ角を調整する手元" loading="lazy"></div><figcaption>ライ角を調整する手元</figcaption></figure><figure><div class="ph"><img src="assets/img/ga4.jpg" width="340" height="340" alt="シャフトを計測する様子" loading="lazy"></div><figcaption>シャフトを計測する様子</figcaption></figure><figure><div class="ph"><img src="assets/img/ga3.jpg" width="340" height="340" alt="ウェッジ" loading="lazy"></div><figcaption>ウェッジ</figcaption></figure><figure><div class="ph"><img src="assets/img/ga1.jpg" width="340" height="340" alt="グリップが並ぶ売り場" loading="lazy"></div><figcaption>グリップが並ぶ売り場</figcaption></figure></div>
+      <span class="todo">写真はすべて移転前の店舗のもの。新しい店舗で撮り直す</span>
+    </div>
+  </section>
+
+  <section class="sec sec--paper" id="contact">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">ご相談</p><h2 class="sec-title">相談だけでも、<wbr>お気軽にどうぞ。</h2><p class="sec-lead">「グリップを3本替えたい」のひとことから。ご都合のいい方法でご連絡ください。</p></div>
+      <div class="contact-grid">
+        <article class="contact-card contact-card--line" id="line">
+          <p class="contact-card__label"><svg width="18" height="18" viewBox="0 0 24 24" stroke-width="2.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>いちばん手軽</p>
+          <h3 class="contact-card__title">LINEで相談</h3>
+          <p class="contact-card__text">クラブの悩みや、営業時間外のご来店のご相談も、トークからどうぞ。</p>
+          <div class="contact-card__foot">
+            <a class="btn btn--white" href="https://line.me/R/ti/p/@REPLACE_ME" target="_blank" rel="noopener">LINEで相談する →</a>
+            <span class="todo">LINE公式アカウントのURLが未設定（ボタンは仮のリンク）</span>
+          </div>
+        </article>
+        <article class="contact-card">
+          <p class="contact-card__label"><svg width="17" height="17" viewBox="0 0 24 24" stroke-width="2.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>お急ぎのときに</p>
+          <h3 class="contact-card__title">電話で相談</h3>
+          <a class="contact-card__tel" href="tel:03-6873-7424">03-6873-7424</a>
+          <p class="contact-card__sub">11:00〜19:00（火曜定休）<br>作業中は電話に出られないことがあります。折り返しますので、お名前を残してください。</p>
+        </article>
+        <article class="contact-card">
+          <p class="contact-card__label"><svg width="18" height="18" viewBox="0 0 24 24" stroke-width="2.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>日々の様子を見る</p>
+          <h3 class="contact-card__title">Instagram</h3>
+          <p class="contact-card__text">日々の作業や入荷を載せています。DMからのご相談もどうぞ。</p>
+          <div class="contact-card__foot">
+            <a class="btn btn--outline" href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">@golferskoubou ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="ft">
   <div class="wrap">
     <div class="ft__in">
-      <div>
-        <p class="ft__name">ゴルファーズ工房</p>
-        <p>〒174-0046　東京都板橋区蓮根2丁目19-27<br>都営三田線 蓮根駅<br>営業 11:00〜19:00　定休 火曜日<br><a href="tel:03-6873-7424">03-6873-7424</a></p>
+      <div class="ft__brand">
+        <a class="ft__logo-plate" href="index.html" aria-label="ゴルファーズ工房 トップへ"><img src="assets/img/logo.png" width="339" height="120" alt="Golfer's工房（ゴルファーズ工房）"></a>
+        <p class="ft__addr">〒174-0046 東京都板橋区蓮根2丁目19-27<br>都営三田線 蓮根駅<br>営業 11:00〜19:00　定休 火曜日<br>TEL <a class="num" href="tel:03-6873-7424">03-6873-7424</a></p>
       </div>
       <nav class="ft__nav" aria-label="フッターメニュー">
-        <a href="index.html">トップ</a><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a href="news.html">お知らせ</a><a href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">Instagram</a>
+        <a href="index.html">トップ</a><a href="price.html">料金表</a><a href="members.html">メンバーズ</a><a href="shop.html">店舗案内</a><a href="news.html">お知らせ</a><a href="index.html#contact">ご相談</a><a href="https://www.instagram.com/golferskoubou/" target="_blank" rel="noopener">Instagram</a>
       </nav>
     </div>
     <p class="ft__cp">© ゴルファーズ工房</p>
