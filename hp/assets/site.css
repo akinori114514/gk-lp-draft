@@ -574,7 +574,7 @@ ul, ol {
   text-underline-offset: 3px;
 }
 
-/* 店内ワイド写真（1700×600） */
+/* 店内ワイド写真（PC 1800×765・スマホは別の切り抜き 1080×675） */
 .hero__photo {
   grid-area: photo;
 }
@@ -588,9 +588,8 @@ ul, ol {
 
 .hero__photo-frame img {
   width: 100%;
-  aspect-ratio: 1700 / 600;
+  aspect-ratio: 1800 / 765;
   object-fit: cover;
-  object-position: 50% 58%;
 }
 
 .photo-cap {
@@ -1336,6 +1335,23 @@ ul, ol {
   border: 0;
 }
 
+/* お店の外観。目印が分かるように地図の下に置く */
+.access__photo {
+  margin-top: clamp(24px, 3.8vw, 44px);
+}
+
+.access__photo img {
+  aspect-ratio: 5 / 2;
+  object-position: 50% 70%;
+}
+
+@media (max-width: 640px) {
+  .access__photo img {
+    aspect-ratio: 4 / 3;
+    object-position: 62% 50%;
+  }
+}
+
 /* ==========================================================================
    7. ご相談（LINE・電話・Instagram）
    ========================================================================== */
@@ -1586,7 +1602,6 @@ ul, ol {
 
   .hero__photo-frame img {
     aspect-ratio: 16 / 10;
-    object-position: 48% 58%;
   }
 
   .hero__info {
